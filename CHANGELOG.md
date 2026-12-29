@@ -1,5 +1,11 @@
 # nest-edge
 
+## 2.0.12
+
+### Patch Changes
+
+- nest-edge 2.0.12 raises the minimum edge.js version to 6.5.3, with no API changes.
+
 ## 2.0.11
 
 ### Patch Changes
